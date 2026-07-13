@@ -18,13 +18,10 @@ https://github.com/shahanaswami2007-afk/cyborg-landing-page
 
 ---
 
+
 ## 📸 Project Preview
 
-> *(You can add a screenshot later by uploading `preview.png` and replacing the line below with an image.)*
-
-```markdown
 ![NEXORA Landing Page](preview.png)
-```
 
 ---
 
@@ -128,7 +125,8 @@ This project was created to explore futuristic web design concepts while enhanci
 **GitHub:**  
 https://github.com/shahanaswami2007-afk
 
-**LinkedIn:** *(Add your LinkedIn profile URL here if you'd like.)*
+**LinkedIn:** 
+https://www.linkedin.com/in/shahana-swaminathan-csbs/
 
 ---
 
