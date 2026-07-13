@@ -57,6 +57,8 @@ The objective of this project is to create a visually appealing and responsive l
 
 ## 📸 Preview
 
+![NEXORA Landing Page](preview.png)
+
 ### Home Page
 - Futuristic Hero Section
 - AI Robot Illustration
