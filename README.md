@@ -1,28 +1,48 @@
-# 🤖 NEXORA - Cyborg-Themed Landing Page
+# 🤖 NEXORA – Cyborg-Themed Landing Page
 
 ## 🚀 Project Overview
 
-NEXORA is a futuristic, responsive landing page inspired by Artificial Intelligence, Robotics, and Cybernetic Technology. It is designed with a modern cyberpunk UI that provides an engaging user experience using HTML, CSS, and JavaScript.
+NEXORA is a futuristic, responsive landing page inspired by Artificial Intelligence, Robotics, and Cybernetic Technology. The project showcases a modern cyberpunk-themed user interface with interactive sections, smooth navigation, and a responsive design built using HTML, CSS, and JavaScript.
 
-This project was developed as part of the **TechFest Ambassador Selection - Web Development Task 1 (Cyborg-Themed Landing Page Development).**
+This project was developed as part of the **TechFest Ambassador Selection – Web Development Task 1 (Cyborg-Themed Landing Page Development).**
+
+---
+
+## 🌐 Live Demo
+
+🔗 **Live Website:**  
+https://shahanaswami2007-afk.github.io/cyborg-landing-page/
+
+💻 **GitHub Repository:**  
+https://github.com/shahanaswami2007-afk/cyborg-landing-page
+
+---
+
+## 📸 Project Preview
+
+> *(You can add a screenshot later by uploading `preview.png` and replacing the line below with an image.)*
+
+```markdown
+![NEXORA Landing Page](preview.png)
+```
 
 ---
 
 ## ✨ Features
 
-- 🔹 Responsive Landing Page
-- 🔹 Modern Cyberpunk UI Design
-- 🔹 Fixed Navigation Bar
-- 🔹 Hero Section with Futuristic Robot
-- 🔹 About Section
-- 🔹 Feature Cards
-- 🔹 Technology Timeline
-- 🔹 Statistics Section
-- 🔹 Testimonials
-- 🔹 Contact Form
-- 🔹 Footer with Social Icons
-- 🔹 Smooth Scrolling Navigation
-- 🔹 Hover Animations
+- 🚀 Responsive Landing Page
+- 🤖 Futuristic Cyberpunk UI Design
+- 🧭 Fixed Navigation Bar
+- 🦾 Hero Section with AI Robot
+- ℹ️ About Section
+- 💡 Feature Cards
+- 📅 Technology Timeline
+- 📊 Statistics Section
+- ⭐ Testimonials
+- 📩 Contact Form
+- 🔗 Footer with Social Icons
+- 🎨 Hover Effects
+- 📱 Mobile-Friendly Layout
 
 ---
 
@@ -36,12 +56,13 @@ This project was developed as part of the **TechFest Ambassador Selection - Web 
 
 ## 📂 Project Structure
 
-```
+```text
 cyborg-landing-page/
 │
 ├── index.html
 ├── style.css
 ├── script.js
+├── README.md
 └── assets/
     └── images/
         └── robot.png
@@ -51,41 +72,28 @@ cyborg-landing-page/
 
 ## 🎯 Project Objective
 
-The objective of this project is to create a visually appealing and responsive landing page based on a cyborg theme using modern web development technologies while focusing on creativity, UI/UX, and responsiveness.
-
----
-
-## 📸 Preview
-
-![NEXORA Landing Page](preview.png)
-
-### Home Page
-- Futuristic Hero Section
-- AI Robot Illustration
-- Call-to-Action Buttons
-
-### Features
-- Neural Interface
-- AI Vision
-- Robotic Enhancement
-- Quantum Security
-
-### Technology Timeline
-- AI Research
-- Neural Interface Prototype
-- Human Enhancement
-- NEXORA X1 Launch
+The objective of this project is to design and develop a visually appealing, responsive landing page based on a cyborg theme while demonstrating creativity, modern UI/UX principles, and front-end web development skills.
 
 ---
 
 ## 📱 Responsive Design
 
-The website is designed to work across:
+The website is optimized for:
 
-- Desktop
-- Laptop
-- Tablet
-- Mobile Devices
+- 💻 Desktop
+- 💼 Laptop
+- 📱 Mobile
+- 📲 Tablet
+
+---
+
+## 🚀 Future Enhancements
+
+- 3D animations
+- Dark/Light mode toggle
+- Interactive particle background
+- Advanced scroll animations
+- AI chatbot integration
 
 ---
 
@@ -93,7 +101,7 @@ The website is designed to work across:
 
 **Shahana Swaminathan**
 
-B.Tech – Computer Science and Business Systems (CSBS)
+**B.Tech – Computer Science and Business Systems (CSBS)**
 
 Sri Eshwar College of Engineering
 
@@ -109,4 +117,19 @@ Sri Eshwar College of Engineering
 
 ---
 
-⭐ Thank you for visiting this project!
+## ⭐ Acknowledgement
+
+This project was created to explore futuristic web design concepts while enhancing front-end development skills through creative UI/UX implementation.
+
+---
+
+## 📧 Contact
+
+**GitHub:**  
+https://github.com/shahanaswami2007-afk
+
+**LinkedIn:** *(Add your LinkedIn profile URL here if you'd like.)*
+
+---
+
+⭐ **Thank you for visiting this project!**
